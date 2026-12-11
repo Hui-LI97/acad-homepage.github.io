@@ -20,8 +20,8 @@ Shanghai International Studies University, School of Business and Management
     Assistant Professor at the Department of Business Administration, 2025 – present
 
 # EDUCATION
-Ph.D. in Marketing, Fudan University, 2019 – 2025
-B.A. in Finance, Fudan University, 2015 – 2019
+- Ph.D. in Marketing, Fudan University, 2019 – 2025
+- B.A. in Finance, Fudan University, 2015 – 2019
 
 # PUBLICATIONS
 1. **Hui Li**, Yunlu Yin, and Qian Xu. “Clarifying Individual Contributions: The Divisibility-Appeal Effect in Fundraising.” *Journal of Marketing*, published online, 2026. [[DOI]](https://doi.org/10.1177/00222429261492622)
