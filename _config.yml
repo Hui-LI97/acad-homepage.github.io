@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Hui Li (李慧)"
-description              : "Assistant Professor, School of Business and Management, Shanghai International Studies University"
+description              :
 repository               : "Hui-LI97/Hui-LI97.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,9 +23,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Hui Li"
   avatar           : "images/HuiLi-photo.png"
-  bio              : "Assistant Professor, Department of Business Administration"
+  bio              : "Assistant Professor, Shanghai International Studies University"
   location         : "Shanghai, China"
-  employer         : "Shanghai International Studies University"
+  employer         : 
   pubmed           : 
   googlescholar    : 
   email            : 2025619@shisu.edu.cn
