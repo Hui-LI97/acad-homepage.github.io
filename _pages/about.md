@@ -30,5 +30,5 @@ B.A. in Finance, Fudan University, 2015 – 2019
 
 # TEACHING EXPERIENCE 
 - **Undergraduate:**  Marketing Management; Marketing Technology and Experience Innovation
-- **Ph.D. and M.Phil.:** Consumer Behavior; Digital Marketing
+- **Ph.D. and M.Phil.:** Consumer Behavior
 - **MBA:** Business Experimentation and Managerial Decision-Making
