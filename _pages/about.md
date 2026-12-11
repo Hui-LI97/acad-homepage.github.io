@@ -17,7 +17,7 @@ My research examines consumer behavior, with a particular interest in the silver
 
 # ACADEMIC POSITION
 Shanghai International Studies University, School of Business and Management
-    Assistant Professor at the Department of Business Administration, 2025 – present
+Assistant Professor at the Department of Business Administration, 2025 – present
 
 # EDUCATION
 - Ph.D. in Marketing, Fudan University, 2019 – 2025
