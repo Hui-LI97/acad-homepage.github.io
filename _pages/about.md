@@ -29,9 +29,9 @@ Shanghai International Studies University, School of Business and Management<br>
 2. **Hui Li**, Ruiqing Li, Zhilin Yang, and Liyin Jin. “How Invoking Science in the Production Process of Geographical Indication Products Impacts Consumer’s Perceived Authenticity and Product Valuation.” *Psychology & Marketing*, 42(7), 1848–1864, 2025. [[DOI]](https://doi.org/10.1002/mar.22209)
 
 # SELECTED WORKING PAPERS
-1. Misreading Older Consumers
-2. Expressions of Motivation and Workplace Ageism
-3. When Age Adds Value in Advertising
+- Misreading Older Consumers
+- Expressions of Motivation and Workplace Ageism
+- When Age Adds Value in Advertising
 
 # TEACHING EXPERIENCE 
 - **Undergraduate:**  Marketing Management; Marketing Technology and Experience Innovation
