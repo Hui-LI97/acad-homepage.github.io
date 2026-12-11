@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Hui Li (李慧)"
-description              :
+description              : ""
 repository               : "Hui-LI97/Hui-LI97.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Hui Li"
-  avatar           : "images/HuiLi-photo.png"
+  avatar           : "images/照片 from 李慧.png"
   bio              : "Assistant Professor, Shanghai International Studies University"
   location         : "Shanghai, China"
   employer         : 
