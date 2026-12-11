@@ -1,18 +1,3 @@
 main:
   - title: "About Me"
     url: "/#about-me"
-
-  - title: "Academic Position"
-    url: "/#academic-position"
-
-  - title: "Education"
-    url: "/#education"
-
-  - title: "Publications"
-    url: "/#publications"
-
-  - title: "Working Papers"
-    url: "/#selected-working-papers"
-
-  - title: "Teaching"
-    url: "/#teaching-experience"
