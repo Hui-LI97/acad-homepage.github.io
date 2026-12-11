@@ -17,10 +17,12 @@ My research examines consumer behavior, with a particular interest in the silver
 
 # ACADEMIC POSITION
 Shanghai International Studies University, School of Business and Management
+
     Assistant Professor at the Department of Business Administration, 2025 – present
 
 # EDUCATION
 Ph.D. in Marketing, Fudan University, 2019 – 2025
+
 B.A. in Finance, Fudan University, 2015 – 2019
 
 # PUBLICATIONS
@@ -29,6 +31,6 @@ B.A. in Finance, Fudan University, 2015 – 2019
 2. **Hui Li**, Ruiqing Li, Zhilin Yang, and Liyin Jin. “How Invoking Science in the Production Process of Geographical Indication Products Impacts Consumer’s Perceived Authenticity and Product Valuation.” *Psychology & Marketing*, 42(7), 1848–1864, 2025. [[DOI]](https://doi.org/10.1002/mar.22209)
 
 # TEACHING EXPERIENCE 
-- **Undergraduate:** Marketing Technology and Experience Innovation; Marketing Management
-- **Ph.D. and M.Phil.:** Consumer Behavior
+- **Undergraduate:**  Marketing Management; Marketing Technology and Experience Innovation
+- **Ph.D. and M.Phil.:** Consumer Behavior; Digital Marketing
 - **MBA:** Business Experimentation and Managerial Decision-Making
